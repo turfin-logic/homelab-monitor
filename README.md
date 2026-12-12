@@ -1,6 +1,6 @@
 # 🛰️ HomeLab Monitor
 
-[![GitHub stars](https://img.shields.io/github/stars/SikamikanikoBG/homelab-monitor?style=social)](https://github.com/SikamikanikoBG/homelab-monitor/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/turfin-logic/homelab-monitor?style=social)](https://github.com/turfin-logic/homelab-monitor/stargazers)
 
 ![version](https://img.shields.io/badge/version-0.3.1-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -65,7 +65,7 @@ Requirements: Docker, and — for the GPU panels — an NVIDIA GPU with the
 (No GPU? The container, service and host panels still work fine.)
 
 ```bash
-git clone https://github.com/SikamikanikoBG/homelab-monitor.git
+git clone https://github.com/turfin-logic/homelab-monitor.git
 cd homelab-monitor
 docker compose up -d --build
 ```
